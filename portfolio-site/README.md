@@ -4,7 +4,7 @@
 
 <h1 align="center">Alexis Phillips · Character Sheet</h1>
 <p align="center">A portfolio and resume for a creative technologist, set up like an RPG character sheet.</p>
-<p align="center"><a href="https://untitledblue.github.io/alexis-portfolio-site/"><b>▶ View the live site</b></a> · <a href="https://www.linkedin.com/in/alexiscphillips/">LinkedIn</a></p>
+<p align="center"><a href="https://untitledblue.github.io/portfolio-site/"><b>▶ View the live site</b></a> · <a href="https://www.linkedin.com/in/alexiscphillips/">LinkedIn</a></p>
 
 ---
 
