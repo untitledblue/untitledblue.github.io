@@ -1,38 +1,13 @@
-// Small, progressive enhancements. All content remains readable without JavaScript.
+// Progressive enhancements for the RPG portfolio.
 document.documentElement.classList.add('js');
-const toggle = document.getElementById('mode');
-const setTheme = (theme) => {
-  document.documentElement.dataset.theme = theme;
-  toggle.setAttribute('aria-pressed', String(theme === 'light'));
-  toggle.setAttribute('aria-label', theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme');
-  const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.content = theme === 'light' ? '#eef2fa' : '#0e1426';
-};
-try { const saved = localStorage.getItem('ap-theme'); if (saved === 'light' || saved === 'dark') setTheme(saved); }
-catch (_) { /* Content still works if storage is disabled. */ }
-toggle.addEventListener('click', () => {
-  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-  setTheme(next);
-  try { localStorage.setItem('ap-theme', next); } catch (_) {}
-});
-const buttons = Array.from(document.querySelectorAll('.filters button'));
-const cards = Array.from(document.querySelectorAll('.project'));
-const notice = document.getElementById('filterNotice');
-buttons.forEach((button) => button.addEventListener('click', () => {
-  const category = button.dataset.category;
-  buttons.forEach((b) => { b.classList.toggle('selected', b === button); b.setAttribute('aria-pressed', String(b === button)); });
-  let visible = 0;
-  cards.forEach((card) => { card.hidden = category !== 'all' && card.dataset.type !== category; if (!card.hidden) visible++; });
-  notice.textContent = `${visible} illustrative case studies shown.`;
-}));
-document.getElementById('print').addEventListener('click', () => window.print());
-
-// Load the 3D viewer only when asked, so the page stays fast.
-(function(){var loaded=false;document.querySelectorAll('.model-load').forEach(function(b){b.addEventListener('click',function(){
-b.disabled=true;b.textContent='Loading 3D model…';
-if(!loaded){loaded=true;var s=document.createElement('script');s.type='module';s.src='https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js';document.head.appendChild(s);}
-var st=document.getElementById(b.dataset.stage),m=document.createElement('model-viewer');
-m.setAttribute('src',b.dataset.src);m.setAttribute('alt',b.dataset.alt||'Interactive 3D model');m.setAttribute('camera-controls','');m.setAttribute('auto-rotate','');m.setAttribute('touch-action','pan-y');m.setAttribute('shadow-intensity','1');if(b.dataset.autoplay){m.setAttribute('autoplay','');m.removeAttribute('auto-rotate');}
-m.addEventListener('load',function(){st.querySelectorAll('.model-poster,.slot').forEach(function(e){e.remove()});b.remove()});
-m.addEventListener('error',function(){m.remove();b.disabled=false;b.textContent='Could not load. Try again ↻'});
-st.appendChild(m);});});})();
+const toggle=document.getElementById('mode');
+function setTheme(theme){document.documentElement.dataset.theme=theme;if(toggle){toggle.setAttribute('aria-pressed',String(theme==='light'));toggle.setAttribute('aria-label',theme==='light'?'Switch to dark theme':'Switch to light theme')}const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=theme==='light'?'#eef2fa':'#0e1426'}
+try{const saved=localStorage.getItem('ap-theme');if(saved==='light'||saved==='dark')setTheme(saved)}catch(_){}
+if(toggle)toggle.addEventListener('click',()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';setTheme(next);try{localStorage.setItem('ap-theme',next)}catch(_){}});
+const buttons=[...document.querySelectorAll('.filters button')],cards=[...document.querySelectorAll('.project')],notice=document.getElementById('filterNotice');
+buttons.forEach(button=>button.addEventListener('click',()=>{const category=button.dataset.category;buttons.forEach(b=>{b.classList.toggle('selected',b===button);b.setAttribute('aria-pressed',String(b===button))});let visible=0;cards.forEach(card=>{card.hidden=category!=='all'&&card.dataset.type!==category;if(!card.hidden)visible++});if(notice)notice.textContent=`${visible} projects shown.`}));
+// Add clear case-study links to the three relevant cards without altering existing illustrations.
+const destinations=[['Event companion for leadership','case-studies/event-companion.html'],['Employee integration hub','case-studies/employee-integration.html'],['Internal communications calendar','case-studies/internal-comms-calendar.html']];
+destinations.forEach(([title,url])=>{const card=cards.find(c=>c.querySelector('h3')?.textContent.trim()===title);if(!card)return;const inner=card.querySelector('.project-inner');if(!inner)return;const p=document.createElement('p');const a=document.createElement('a');a.href=url;a.textContent='Read case study →';a.setAttribute('aria-label',`Read ${title} case study`);a.style.cssText='display:inline-block;margin-top:12px;color:var(--accent,#50e0bb);font-weight:700;text-underline-offset:4px';p.appendChild(a);inner.appendChild(p)});
+const print=document.getElementById('print');if(print)print.addEventListener('click',()=>window.print());
+(function(){let loaded=false;document.querySelectorAll('.model-load').forEach(b=>b.addEventListener('click',()=>{b.disabled=true;b.textContent='Loading 3D model…';if(!loaded){loaded=true;const s=document.createElement('script');s.type='module';s.src='https://<scrubbed-url-domain>/ajax/libs/model-viewer/4.4.0/model-viewer.min.js';document.head.appendChild(s)}const st=document.getElementById(b.dataset.stage);if(!st)return;const m=document.createElement('model-viewer');m.setAttribute('src',b.dataset.src);m.setAttribute('alt',b.dataset.alt||'Interactive 3D model');m.setAttribute('camera-controls','');m.setAttribute('auto-rotate','');m.setAttribute('touch-action','pan-y');m.setAttribute('shadow-intensity','1');m.addEventListener('load',()=>{st.querySelectorAll('.model-poster,.slot').forEach(e=>e.remove());b.remove()});m.addEventListener('error',()=>{m.remove();b.disabled=false;b.textContent='Could not load. Try again ↻'});st.appendChild(m)}))})();
