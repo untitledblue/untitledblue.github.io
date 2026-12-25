@@ -8,7 +8,7 @@
 
 A hands-on portfolio spanning UX/UI, interactive digital experiences, Microsoft Power Platform, SharePoint, and creative technology.
 
-[**Explore the portfolio ↗**](https://<scrubbed-url-domain>/portfolio-site/) · [**Selected work**](https://<scrubbed-url-domain>/portfolio-site/#work) · [**LinkedIn**](https://<scrubbed-url-domain>/in/alexiscphillips/)
+[**Explore the portfolio ↗**](https://untitledblue.github.io/portfolio-site/) · [**Selected work**](https://untitledblue.github.io/portfolio-site/#work) · [**LinkedIn**](https://linkedin.com/in/alexiscphillips/)
 
 </div>
 
