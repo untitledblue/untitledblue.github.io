@@ -2,7 +2,7 @@
 
 **A game-inspired portfolio about real digital experiences, prototypes, and creative work.**
 
-[**View the live portfolio ↗**](https://<scrubbed-url-domain>/portfolio-site/) · [**Read the case studies**](https://<scrubbed-url-domain>/portfolio-site/#work) · [**Repository overview**](../README.md)
+[**View the live portfolio ↗**](https://untitledblue.github.io/portfolio-site/) · [**Read the case studies**](https://untitledblue.github.io/portfolio-site/#work) · [**Repository overview**](https://untitledblue.github.io/README.md)
 
 ## What's here
 
