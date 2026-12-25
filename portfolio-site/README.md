@@ -1,34 +1,40 @@
-<p align="center">
-  <img src="assets/avatar-256.png" width="120" alt="Illustrated portrait of Alexis Phillips" />
-</p>
+# Alexis Phillips | Portfolio Site
 
-<h1 align="center">Alexis Phillips · Character Sheet</h1>
-<p align="center">A portfolio and resume for a creative technologist, set up like an RPG character sheet.</p>
-<p align="center"><a href="https://untitledblue.github.io/portfolio-site/"><b>▶ View the live site</b></a> · <a href="https://www.linkedin.com/in/alexiscphillips/">LinkedIn</a></p>
+**A game-inspired portfolio about real digital experiences, prototypes, and creative work.**
 
----
+[**View the live portfolio ↗**](https://<scrubbed-url-domain>/portfolio-site/) · [**Read the case studies**](https://<scrubbed-url-domain>/portfolio-site/#work) · [**Repository overview**](../README.md)
 
-## About
-I'm a creative technologist working in enterprise communications. I combine visual design, UX and information architecture, and AI prototyping to turn one-off creative requests into reusable, people-friendly systems.
+## What's here
 
-This site presents that work with game-style labels: a **character record**, **skill tree**, **quest log** and **campaign history**. It uses real experience, with no invented stats, levels or achievement counts.
+- **Overview:** Background, approach, and current digital experience focus.
+- **Skill tree:** UX/UI, Power Apps, SharePoint, AI experimentation, and developer collaboration.
+- **Quest log:** Selected projects with honest labels for deployed work versus prototypes.
+- **Individual case studies:** More detail about the problem, design decisions, implementation, collaboration, and what can actually be claimed about outcomes.
+- **Crafting workshop:** 3D models, printed objects, and creative experiments.
+- **Experience:** Professional background and transferable technical skills.
 
-## What's inside
-| File | Purpose |
-| --- | --- |
-| `index.html` | All content and page structure |
-| `styles.css` | Layout, dark/light themes, responsive and print styles |
-| `script.js` | Small extras: project filters, theme toggle, print button |
-| `assets/` | Illustrated avatar (character card, favicon, link preview) |
+## Case studies
 
-## Built with
-Plain HTML, CSS and a little JavaScript. No frameworks, build tools, trackers, cookies or external fonts. It works with keyboard navigation and screen readers, and respects reduced-motion settings.
+| Page | Focus | Status |
+| --- | --- | --- |
+| [Event companion](case-studies/event-companion.html) | Mobile-oriented Power App for a three-day internal event; UX, app build, and specialist developer collaboration | Deployed; anonymized |
+| [Employee integration](case-studies/employee-integration.html) | SharePoint information hub, contact directories, and JSON list formatting | Deployed; anonymized |
+| [Internal communications calendar](case-studies/internal-comms-calendar.html) | Power Apps Vibe prototype, Dataverse model, multi-scale calendar views, and filtering | Prototype; not deployed |
 
-To preview locally, open `index.html` in a browser.
+## Site files
+
+- `index.html`: Portfolio landing page and project cards.
+- `styles.css`: Responsive layout and main theme.
+- `script.js`: Theme toggle, filtering, print, and on-demand 3D model viewing.
+- `assets/`: Avatar and 3D workshop assets.
+- `case-studies/*.html`: Individual project stories.
+- `case-studies/styles.css`: Case-study layout and styling.
+- `case-studies/assets/`: Approved calendar prototype screenshots.
+
+**Local preview:** Open `index.html` in a browser or run it through a local server. For case-study pages, use the links above or navigate from the portfolio project cards.
 
 ## Notes
-- Project visuals are original CSS illustrations. Names like *Signal*, *Atlas*, *Flow* and *Kit* are fictional concepts, not screenshots of employer systems.
-- Descriptions are anonymized summaries of professional work. Nothing here implies employer endorsement.
-- Avatar: AI-assisted illustrated portrait of me.
 
-© Alexis Phillips. Please don't reuse the avatar or personal content without permission.
+The playful RPG vocabulary is a visual and navigation choice, not a claim of invented levels or achievements. Professional examples are anonymized where necessary. Internal application links, confidential data, and unsupported performance metrics are intentionally excluded. This is a personal site, not an employer-endorsed publication.
+
+© Alexis Phillips. Please don't reuse personal illustrations or creative assets without permission.
