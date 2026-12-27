@@ -1,1 +1,130 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SUMMIT³ Event Companion | Alexis Phillips</title><meta name="description" content="Anonymized case study of a deployed mobile Power App for a three-day leadership event."><link rel="stylesheet" href="styles.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap"><a href="../index.html#work">← Back to quest log</a><span>AP / CASE STUDY 01</span></div></header><main id="main"><section class="hero wrap"><p class="eyebrow">Deployed experience / Power Apps</p><h1>An event companion built for people on the move.</h1><p class="lead">A mobile Power App that brings the agenda, the people, the logistics, and the conversation together in one place for a three-day leadership gathering.</p><div class="chips"><span>UX/UI</span><span>Power Apps</span><span>SharePoint</span><span>Interactive prototyping</span><span>Developer collaboration</span></div><figure class="figure"><img src="assets/Summit-App-Phone-Mockup.png" alt="SUMMIT3 event app shown on a phone: splash screen and home screen with venue, dates, and a grid of shortcut tiles"><figcaption>Splash and home screens. The home screen is the hub: event details, trip and arrival actions, and eight shortcut tiles.</figcaption></figure></section><section class="section wrap"><div class="grid"><article class="panel"><p class="label">The challenge</p><h2>Make a complex event easy to navigate.</h2><p>Attendees needed a convenient way to access event information over several days without searching through disconnected emails and documents. The design had to work on a phone, in dim conference rooms, and support different needs at each stage: before arrival, during sessions, and afterwards.</p></article><aside class="panel"><p class="label">My contribution</p><ul><li>Designed layout, navigation, and UI</li><li>Created interactive prototypes</li><li>Built the Power App screens</li><li>Structured content and SharePoint lists</li><li>Worked with a specialist Power Apps developer on advanced functions</li></ul></aside></div></section><section class="section wrap"><h2>From interface to working application</h2><figure class="figure"><img loading="lazy" src="assets/Summit-Screenshots.png" alt="Thirteen app screens: splash, home, agenda, new post, engagement feed, attendees, attendee bio, attendee filter, logistics, FAQ, icebreaker, tech help, and security"><figcaption>The full screen set, recreated with fictional names, venue, dates, and people.</figcaption></figure><h2>Design decisions</h2><h3>1. Keep the essentials one tap away</h3><p>A bottom navigation bar holds the four screens attendees use most: Home, Agenda, Attendees, and Feed. Everything else sits in a grid of tiles on Home (Logistics, Icebreaker, Slido, FAQ, Tech Help, Security), so no screen is more than two taps away. Every inner screen shares the same header, with a back arrow and the attendee's avatar.</p><h3>2. Organize the agenda by day</h3><p>A Tue / Wed / Thu day picker with a slider indicator shows one day at a time. Each session card shows the time, title, summary, and room, and an <strong>Engage</strong> button takes attendees straight into the conversation for that session.</p><h3>3. Turn sessions into conversations</h3><p>The Engagements feed lets attendees share takeaways tied to a session, an icebreaker, or a general topic. Posts can be filtered by event phase (Pre, each day, Post) and by All posts / My posts. Attendees can like posts and remove their own.</p><h3>4. Help people find each other</h3><p>The attendee directory can be filtered by organization or searched by name. Each bio shows a photo, role, short introduction, and table assignments for each day and dinner, with one-tap Teams chat, email, and call buttons.</p><h3>5. Put help where people look for it</h3><p>Logistics, Tech Help, and Security each show the right contact cards, all drawn from one shared contacts list and filtered by role. The FAQ uses expandable cards with icons, and icebreaker prompts open the feed so attendees can answer them.</p><h2>How it's built</h2><p>The app runs on Microsoft 365 with no custom backend. Content and responses live in eight SharePoint lists:</p><div class="grid"><article class="panel"><p class="label">Content</p><ul><li><strong>Agenda</strong>: sessions, times, rooms, summaries</li><li><strong>Attendees</strong>: role, organization, bio, photo, seating</li><li><strong>Contacts</strong>: support team, grouped by role</li><li><strong>FAQ</strong> and <strong>Icebreakers</strong>: editable prompts and answers</li></ul></article><aside class="panel"><p class="label">Responses</p><ul><li><strong>Insights</strong>: feed posts, linked to a session, icebreaker, or general topic</li><li><strong>Reactions</strong>: one like per person per post, switched on or off</li><li><strong>Check-in</strong>: arrival confirmations</li></ul></aside></div><p>Organizers can update the event's content in SharePoint without changing the app. Removed posts are hidden rather than deleted, which keeps a record for organizers. A Power Apps developer handled the more complex functionality, including handling personal information securely, SharePoint list connections, and people lookup. This division of work let the design and technical requirements develop together.</p><h2>What shipped</h2><p>The app was deployed for the three-day event. It demonstrates my ability to move beyond visual mockups into a working application and collaborate on enterprise constraints. I do not have verified engagement or satisfaction metrics, so I do not claim measurable adoption or business impact.</p><h2>What I'd explore next</h2><ul><li>Notifications for agenda changes</li><li>Offline access for venues with weak Wi-Fi</li><li>An organizer dashboard summarizing feed activity</li></ul><p class="note">Confidentiality: The event name, venue, dates, participants, photos, and internal URLs have been replaced with fictional content. The screens reproduce the deployed app's layout and features with that content.</p></section></main><footer class="footer"><div class="wrap"><a href="../index.html#work">← Return to portfolio</a> · <a href="employee-integration.html">Next case study →</a></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>SUMMIT³ Event Companion | Alexis Phillips</title>
+    <meta name="description"
+        content="Anonymized case study of a deployed mobile Power App for a three-day leadership event.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body><a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+        <div class="wrap"><a href="../index.html#work">← Back to quest log</a><span>AP / CASE STUDY 01</span></div>
+    </header>
+    <main id="main">
+        <section class="hero wrap">
+            <p class="eyebrow">Deployed experience / Power Apps</p>
+            <h1>An event companion built for people on the move.</h1>
+            <p class="lead">A mobile Power App that brings the agenda, the people, the logistics, and the conversation
+                together in one place for a three-day leadership gathering.</p>
+            <div class="chips"><span>UX/UI</span><span>Power Apps</span><span>SharePoint</span><span>Interactive
+                    prototyping</span><span>Developer collaboration</span></div>
+            <figure class="figure"><img src="assets/Summit-App-Phone-Mockup.png"
+                    alt="SUMMIT3 event app shown on a phone: splash screen and home screen with venue, dates, and a grid of shortcut tiles">
+                <figcaption>Splash and home screens. The home screen is the hub: event details, trip and arrival
+                    actions, and eight shortcut tiles.</figcaption>
+            </figure>
+        </section>
+        <section class="section wrap">
+            <div class="grid">
+                <article class="panel">
+                    <p class="label">The challenge</p>
+                    <h2>Make a complex event easy to navigate.</h2>
+                    <p>Attendees needed a convenient way to access event information over several days without searching
+                        through disconnected emails and documents. The design had to work on a phone, in dim conference
+                        rooms, and support different needs at each stage: before arrival, during sessions, and
+                        afterwards.</p>
+                </article>
+                <aside class="panel">
+                    <p class="label">My contribution</p>
+                    <ul>
+                        <li>Designed layout, navigation, and UI</li>
+                        <li>Created interactive prototypes</li>
+                        <li>Built the Power App screens</li>
+                        <li>Structured content and SharePoint lists</li>
+                        <li>Worked with a specialist Power Apps developer on advanced functions</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+        <section class="section wrap">
+            <h2>From interface to working application</h2>
+            <figure class="figure"><img loading="lazy" src="assets/Summit-Screenshots.png"
+                    alt="Thirteen app screens: splash, home, agenda, new post, engagement feed, attendees, attendee bio, attendee filter, logistics, FAQ, icebreaker, tech help, and security">
+                <figcaption>The full screen set, recreated with fictional names, venue, dates, and people.</figcaption>
+            </figure>
+            <h2>Design decisions</h2>
+            <h3>1. Keep the essentials one tap away</h3>
+            <p>A bottom navigation bar holds the four screens attendees use most: Home, Agenda, Attendees, and Feed.
+                Everything else sits in a grid of tiles on Home (Logistics, Icebreaker, Slido, FAQ, Tech Help,
+                Security), so no screen is more than two taps away. Every inner screen shares the same header, with a
+                back arrow and the attendee's avatar.</p>
+            <h3>2. Organize the agenda by day</h3>
+            <p>A Tue / Wed / Thu day picker with a slider indicator shows one day at a time. Each session card shows the
+                time, title, summary, and room, and an <strong>Engage</strong> button takes attendees straight into the
+                conversation for that session.</p>
+            <h3>3. Turn sessions into conversations</h3>
+            <p>The Engagements feed lets attendees share takeaways tied to a session, an icebreaker, or a general topic.
+                Posts can be filtered by event phase (Pre, each day, Post) and by All posts / My posts. Attendees can
+                like posts and remove their own.</p>
+            <h3>4. Help people find each other</h3>
+            <p>The attendee directory can be filtered by organization or searched by name. Each bio shows a photo, role,
+                short introduction, and table assignments for each day and dinner, with one-tap Teams chat, email, and
+                call buttons.</p>
+            <h3>5. Put help where people look for it</h3>
+            <p>Logistics, Tech Help, and Security each show the right contact cards, all drawn from one shared contacts
+                list and filtered by role. The FAQ uses expandable cards with icons, and icebreaker prompts open the
+                feed so attendees can answer them.</p>
+            <h2>How it's built</h2>
+            <p>The app runs on Microsoft 365 with no custom backend. Content and responses live in eight SharePoint
+                lists:</p>
+            <div class="grid">
+                <article class="panel">
+                    <p class="label">Content</p>
+                    <ul>
+                        <li><strong>Agenda</strong>: sessions, times, rooms, summaries</li>
+                        <li><strong>Attendees</strong>: role, organization, bio, photo, seating</li>
+                        <li><strong>Contacts</strong>: support team, grouped by role</li>
+                        <li><strong>FAQ</strong> and <strong>Icebreakers</strong>: editable prompts and answers</li>
+                    </ul>
+                </article>
+                <aside class="panel">
+                    <p class="label">Responses</p>
+                    <ul>
+                        <li><strong>Insights</strong>: feed posts, linked to a session, icebreaker, or general topic
+                        </li>
+                        <li><strong>Reactions</strong>: one like per person per post, switched on or off</li>
+                        <li><strong>Check-in</strong>: arrival confirmations</li>
+                    </ul>
+                </aside>
+            </div>
+            <p>Organizers can update the event's content in SharePoint without changing the app. Removed posts are
+                hidden rather than deleted, which keeps a record for organizers. A Power Apps developer handled the more
+                complex functionality, including handling personal information securely, SharePoint list connections,
+                and people lookup. This division of work let the design and technical requirements develop together.</p>
+            <h2>What shipped</h2>
+            <p>The app was deployed for the three-day event. It demonstrates my ability to move beyond visual mockups
+                into a working application and collaborate on enterprise constraints. I do not have verified engagement
+                or satisfaction metrics, so I do not claim measurable adoption or business impact.</p>
+            <h2>What I'd explore next</h2>
+            <ul>
+                <li>Notifications for agenda changes</li>
+                <li>Offline access for venues with weak Wi-Fi</li>
+                <li>An organizer dashboard summarizing feed activity</li>
+            </ul>
+            <p class="note">Confidentiality: The event name, venue, dates, participants, photos, and internal URLs have
+                been replaced with fictional content. The screens reproduce the deployed app's layout and features with
+                that content.</p>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap"><a href="../index.html#work">← Return to portfolio</a> · <a
+                href="employee-integration.html">Next case study →</a></div>
+    </footer>
+</body>
+
+</html>
